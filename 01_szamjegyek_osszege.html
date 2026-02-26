@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //1. Feladat
+
+        let szam = prompt("Kérlek adj meg egy pozitív egész számot!")
+        let osszeg = 0;
+        let foltyasd = true
+
+        while (folytasd)
+        if (szam > 0) {
+            for (let i = 0; i < szam.length; i++) {
+                 osszeg += parseInt(szam[i]);
+                }
+                folytasd = false;           
+        }           else {
+            console.log("Csak pozitív számot adj meg.")
+            szam = prompt("Csak pozitív egés számot adj meg, Kérlek adj meg egy pozitív egész számot! ")
+        }
+
+        console.log(osszeg);
+    </script>
+</body>
+</html>
